@@ -1,0 +1,26 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12        # required for file uploads
+
+# ── Config & validation ───────────────────────────────────────────────────────
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# ── Embeddings (free, local — no API key needed) ──────────────────────────────
+sentence-transformers==3.3.1    # pulls in torch, transformers, etc.
+
+# ── Vector search ─────────────────────────────────────────────────────────────
+faiss-cpu==1.9.0                # CPU-only build (~50 MB). Use faiss-gpu if you have CUDA.
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+numpy==1.26.4
+
+# ── Phase 2 LLM ───────────────────────────────────────────────────────────────
+# Ollama: no extra package needed — uses httpx (already listed above)
+groq==0.13.0                    # only needed if LLM_PROVIDER=groq
+# openai==1.58.1                # only needed if LLM_PROVIDER=openai
+
+# ── Dev / testing ─────────────────────────────────────────────────────────────
+pytest==8.3.4
+httpx==0.28.1                   # for FastAPI TestClient

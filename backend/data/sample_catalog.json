@@ -1,0 +1,225 @@
+{
+  "client_id": "demo-store",
+  "products": [
+    {
+      "id": "SHOE-001",
+      "name": "Nike Air Zoom Pegasus 40 Running Shoes",
+      "description": "Lightweight daily trainer with React foam cushioning and Zoom Air unit in the forefoot. Breathable mesh upper keeps feet cool on long runs.",
+      "price": 4999,
+      "category": "footwear",
+      "brand": "Nike",
+      "tags": ["running", "shoes", "sports", "lightweight", "men", "foam"],
+      "image_url": "https://example.com/images/nike-pegasus-40.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SHOE-002",
+      "name": "Adidas Ultraboost 23 Running Shoes",
+      "description": "Premium running shoe with Boost midsole for energy return. Primeknit upper adapts to your foot for a sock-like fit. Ideal for marathon training.",
+      "price": 7999,
+      "category": "footwear",
+      "brand": "Adidas",
+      "tags": ["running", "shoes", "premium", "marathon", "boost", "men", "women"],
+      "image_url": "https://example.com/images/adidas-ultraboost-23.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SHOE-003",
+      "name": "Puma Resolve Street Running Shoes",
+      "description": "Budget-friendly running shoe with EverRide foam sole and flexible outsole. Great for beginners and casual runners.",
+      "price": 2499,
+      "category": "footwear",
+      "brand": "Puma",
+      "tags": ["running", "shoes", "budget", "casual", "beginners", "men"],
+      "image_url": "https://example.com/images/puma-resolve-street.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SHOE-004",
+      "name": "Skechers GOwalk 6 Walking Shoes",
+      "description": "Ultra-lightweight walking shoe with Air-Cooled Goga Mat insole. Slip-on design with machine-washable upper. Perfect for daily walks.",
+      "price": 3499,
+      "category": "footwear",
+      "brand": "Skechers",
+      "tags": ["walking", "shoes", "comfort", "slip-on", "daily", "women", "men"],
+      "image_url": "https://example.com/images/skechers-gowalk-6.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SHOE-005",
+      "name": "Reebok Classic Leather Sneakers",
+      "description": "Iconic leather sneaker with soft garment leather upper and die-cut EVA midsole. Timeless streetwear look suitable for casual everyday use.",
+      "price": 3999,
+      "category": "footwear",
+      "brand": "Reebok",
+      "tags": ["casual", "sneakers", "leather", "classic", "streetwear", "men", "women"],
+      "image_url": "https://example.com/images/reebok-classic-leather.jpg",
+      "in_stock": false
+    },
+    {
+      "id": "ELEC-001",
+      "name": "boAt Rockerz 450 Bluetooth Headphones",
+      "description": "Over-ear wireless headphones with 15-hour battery life, 40mm drivers, and foldable design. Padded ear cushions for all-day comfort.",
+      "price": 1499,
+      "category": "electronics",
+      "brand": "boAt",
+      "tags": ["headphones", "wireless", "bluetooth", "over-ear", "music", "budget"],
+      "image_url": "https://example.com/images/boat-rockerz-450.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "ELEC-002",
+      "name": "Sony WH-1000XM5 Noise Cancelling Headphones",
+      "description": "Industry-leading active noise cancellation with 30-hour battery. Crystal-clear call quality, multipoint connection, and foldable design for travel.",
+      "price": 24999,
+      "category": "electronics",
+      "brand": "Sony",
+      "tags": ["headphones", "noise-cancelling", "premium", "wireless", "travel", "ANC"],
+      "image_url": "https://example.com/images/sony-wh1000xm5.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "ELEC-003",
+      "name": "Redmi Buds 4 Active True Wireless Earbuds",
+      "description": "TWS earbuds with 30dB active noise cancellation, 28-hour total playback (7h + 21h case), and IP54 water resistance.",
+      "price": 1299,
+      "category": "electronics",
+      "brand": "Redmi",
+      "tags": ["earbuds", "tws", "wireless", "ANC", "budget", "water-resistant"],
+      "image_url": "https://example.com/images/redmi-buds-4-active.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "ELEC-004",
+      "name": "Apple Watch Series 9 (41mm)",
+      "description": "Always-on Retina display, blood oxygen sensor, ECG app, crash detection, and 18-hour battery. Works seamlessly with iPhone.",
+      "price": 41900,
+      "category": "electronics",
+      "brand": "Apple",
+      "tags": ["smartwatch", "apple", "fitness", "health", "premium", "iOS"],
+      "image_url": "https://example.com/images/apple-watch-s9.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "ELEC-005",
+      "name": "Noise ColorFit Pro 4 Smartwatch",
+      "description": "1.72-inch AMOLED display, Bluetooth calling, 100+ sports modes, 7-day battery, and SpO2 + heart rate monitoring.",
+      "price": 2999,
+      "category": "electronics",
+      "brand": "Noise",
+      "tags": ["smartwatch", "budget", "fitness", "AMOLED", "bluetooth-calling"],
+      "image_url": "https://example.com/images/noise-colorfit-pro4.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "CLTH-001",
+      "name": "H&M Slim Fit Cotton T-Shirt",
+      "description": "Slim-fit T-shirt in soft cotton jersey. Ribbed crew neck and short sleeves. Available in multiple colours.",
+      "price": 599,
+      "category": "clothing",
+      "brand": "H&M",
+      "tags": ["t-shirt", "casual", "cotton", "slim-fit", "men", "everyday"],
+      "image_url": "https://example.com/images/hm-slim-tshirt.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "CLTH-002",
+      "name": "Levi's 511 Slim Fit Jeans",
+      "description": "Slim fit jeans made with Flex fabric that moves with you. Sits below waist with room through hip and thigh. Machine washable.",
+      "price": 2999,
+      "category": "clothing",
+      "brand": "Levi's",
+      "tags": ["jeans", "denim", "slim-fit", "men", "casual", "stretchable"],
+      "image_url": "https://example.com/images/levis-511.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "CLTH-003",
+      "name": "Allen Solly Regular Fit Formal Shirt",
+      "description": "Regular-fit formal shirt in premium cotton blend. Spread collar, full sleeves. Available in solid and checked patterns. Office-ready.",
+      "price": 1299,
+      "category": "clothing",
+      "brand": "Allen Solly",
+      "tags": ["shirt", "formal", "office", "cotton", "men", "full-sleeve"],
+      "image_url": "https://example.com/images/allen-solly-formal.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "CLTH-004",
+      "name": "Zara Women's Floral Midi Dress",
+      "description": "Flowy midi dress with V-neckline, adjustable straps, and all-over floral print. Lined fabric, invisible zip at back.",
+      "price": 3499,
+      "category": "clothing",
+      "brand": "Zara",
+      "tags": ["dress", "midi", "floral", "women", "casual", "summer"],
+      "image_url": "https://example.com/images/zara-floral-midi.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "CLTH-005",
+      "name": "Decathlon Kalenji Men's Running T-Shirt",
+      "description": "Moisture-wicking polyester running T-shirt with flatlock seams to prevent chafing. Breathable mesh panels on sides.",
+      "price": 499,
+      "category": "clothing",
+      "brand": "Decathlon",
+      "tags": ["t-shirt", "running", "sports", "men", "moisture-wicking", "budget"],
+      "image_url": "https://example.com/images/kalenji-run-tshirt.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "BAG-001",
+      "name": "Wildcraft Zest 22L Backpack",
+      "description": "22-litre daypack with padded laptop sleeve (up to 15.6\"), mesh back panel for ventilation, and rain cover included.",
+      "price": 1799,
+      "category": "bags",
+      "brand": "Wildcraft",
+      "tags": ["backpack", "laptop-bag", "travel", "college", "waterproof", "22L"],
+      "image_url": "https://example.com/images/wildcraft-zest-22l.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "BAG-002",
+      "name": "Samsonite Openroad Spinner Trolley (55cm)",
+      "description": "Cabin-size hard-shell trolley with TSA lock, 4-wheel spinner system, and expandable main compartment. Lightweight polycarbonate shell.",
+      "price": 8999,
+      "category": "bags",
+      "brand": "Samsonite",
+      "tags": ["trolley", "luggage", "cabin", "travel", "hard-shell", "spinner"],
+      "image_url": "https://example.com/images/samsonite-openroad.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SPRT-001",
+      "name": "Cosco Badminton Racket Combo Set",
+      "description": "Set of 2 aluminium-shaft badminton rackets with 3 shuttlecocks and carry bag. Ideal for recreational players.",
+      "price": 799,
+      "category": "sports",
+      "brand": "Cosco",
+      "tags": ["badminton", "racket", "sports", "indoor", "combo", "recreational"],
+      "image_url": "https://example.com/images/cosco-badminton.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SPRT-002",
+      "name": "Nivia Storm Football Size 5",
+      "description": "FIFA-approved size 5 football with 32-panel hand-stitched PU leather exterior. Butyl bladder for superior air retention.",
+      "price": 699,
+      "category": "sports",
+      "brand": "Nivia",
+      "tags": ["football", "soccer", "sports", "outdoor", "size-5"],
+      "image_url": "https://example.com/images/nivia-storm-football.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "SPRT-003",
+      "name": "Strauss Adjustable Dumbbell Set (2 x 5kg)",
+      "description": "Pair of 5kg rubber-coated dumbbells with anti-roll design and comfortable grip. Suitable for home gym workouts.",
+      "price": 1299,
+      "category": "sports",
+      "brand": "Strauss",
+      "tags": ["dumbbells", "gym", "fitness", "home-gym", "weights", "5kg"],
+      "image_url": "https://example.com/images/strauss-dumbbells-5kg.jpg",
+      "in_stock": true
+    }
+  ]
+}
